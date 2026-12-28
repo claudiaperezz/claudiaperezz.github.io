@@ -1,0 +1,32 @@
+/* Colours: change these to restyle the whole site */
+:root{color-scheme:light;--deep:#062a4d;--blue:#0b4f8a;--red:#c1121f;--ink:#10131a;--soft:#48566a;--tint:#e6f0f9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,60px);font-weight:500}h2{font-size:clamp(28px,3vw,38px);font-weight:500}h3{font-size:22px}
+p{margin:0}a{color:var(--blue)}svg{display:block}svg text{font-family:"Source Sans 3",system-ui,sans-serif}
+:focus-visible{outline:3px solid #ff6b5e;outline-offset:3px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,18px)}.wrap{max-width:1160px;margin-inline:auto}.tint{background:var(--tint)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;align-items:center;position:relative}
+nav a{color:#fff;text-decoration:none;display:inline-block;padding:10px 0}nav a:hover{text-decoration:underline}nav span{display:flex;gap:22px}.me{font-weight:600}
+.hero{position:relative;background:var(--deep);color:#fff;padding-top:18px;overflow:hidden}
+.field{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(90deg,transparent 18%,#000 58%);mask:linear-gradient(90deg,transparent 18%,#000 58%)}
+.lead{position:relative;padding:clamp(56px,10vw,140px) 0 clamp(30px,6vw,90px)}.lead h1{max-width:9em}.lead p{max-width:31em;margin-top:22px;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b{display:inline-block;padding:11px 20px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:17px}.b:hover{background:#9d0d18}.b.o{background:var(--deep);box-shadow:inset 0 0 0 1.5px #fff}.b.o:hover{background:var(--blue)}
+.cards{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px}
+.cards a{color:inherit;text-decoration:none;display:block}.cards svg,.fig svg{width:100%;height:auto;border-radius:10px}.cards a>div{padding-top:18px}
+.cards h3{font-size:26px;margin:4px 0 8px}.kind{color:var(--soft);font-size:15px}.more{color:var(--red);font-weight:600;margin-top:10px}.cards a:hover .more{text-decoration:underline}
+.cards li:first-child:nth-last-child(odd){grid-column:1/-1}.cards li:first-child:nth-last-child(odd) a{display:grid;grid-template-columns:3fr 2fr;gap:36px;align-items:center}
+dl{margin:28px 0 0}dl>div{display:grid;grid-template-columns:210px minmax(0,1fr);gap:4px 28px;padding:22px 0;border-top:1px solid #b9cfe2}dt{color:var(--soft)}dd{margin:0}dd p{margin-top:6px;max-width:40em}
+footer{background:var(--deep);color:#fff}.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}.foot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}.foot a{color:#fff;font-weight:600;padding:10px 0;display:inline-block}.foot p{margin-top:8px}
+.top{background:var(--deep);padding-block:12px}
+article h1{margin:6px 0 14px;font-size:clamp(34px,4.4vw,52px)}.intro{font-size:21px;max-width:36em;color:var(--soft)}.fig{margin:32px 0 44px;max-width:860px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}.two h2{font-size:28px;margin:36px 0 12px}.two h2:first-child{margin-top:0}.two>div p{max-width:38em}
+ol{padding-left:1.3em;margin:0}ol li{padding:0 0 18px 6px}ol li::marker{color:var(--red);font-weight:600}ol h3{font-size:19px}
+figure{margin:32px 0 0}figure img{display:block;width:100%;border:1px solid #b9cfe2;border-radius:10px}figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+aside{background:var(--tint);border-radius:10px;padding:24px}aside h3{font-size:18px;margin-top:18px}aside h3:first-child{margin-top:0}aside p{margin-top:6px}aside .b{margin-top:14px}
+.next{margin-top:48px;padding-top:22px;border-top:1px solid #b9cfe2}
+@media(max-width:760px){.field{opacity:.6}.cards,.two,.cards li:first-child:nth-last-child(odd) a{grid-template-columns:minmax(0,1fr)}.cards li:first-child:nth-last-child(odd) a{gap:0}dl>div{grid-template-columns:minmax(0,1fr)}.field{-webkit-mask:linear-gradient(#0004,#0005 60%,#0006);mask:linear-gradient(#0004,#0005 60%,#0006)}nav span{gap:16px}}
+@media(prefers-reduced-motion:no-preference){.descent{stroke-dasharray:1;animation:go 3s ease-out}@keyframes go{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}

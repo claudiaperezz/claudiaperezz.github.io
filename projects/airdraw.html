@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirDraw</title>
+<meta name="claude:search" content="Draw in the air with your hand and see the line appear on the video, after unlocking the app with a finger code.">
+<meta name="description" content="Draw in the air with your hand and see the line appear on the video, after unlocking the app with a finger code.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AirDraw">
+<meta property="og:description" content="Draw in the air with your hand and see the line appear on the video, after unlocking the app with a finger code.">
+<meta property="og:image" content="https://claudiaperezz.github.io/assets/social.png">
+<meta property="og:url" content="https://claudiaperezz.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="top band"><nav class="wrap" aria-label="Main"><a class="me" href="../index.html">Claudia Pérez Cuadra</a><span><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></span></nav></header>
+<main class="band"><article class="wrap">
+<p class="kind">Computer vision · Team of two</p><h1>AirDraw</h1><p class="intro">Draw in the air with your hand and see the line appear on the video, after unlocking the app with a finger code.</p>
+<div class="fig"><svg viewBox="0 0 640 360" role="img" aria-label="A hand in front of a camera draws a red line in the air"><rect width="640" height="360" fill="#0b4f8a"/><path d="M0 285Q160 235 330 280T640 262V360H0Z" fill="#062a4d" opacity=".5"/>
+<g fill="none" stroke="#cfe4f7" stroke-width="5" stroke-linecap="round"><path d="M40 82V40H82M558 40H600V82M600 278V320H558M82 320H40V278"/></g>
+<path d="M92 214C120 96 196 84 206 156S132 262 176 270 270 60 326 92 262 232 318 226 372 128 424 128" fill="none" stroke="#ff6b5e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none"><g stroke="#fff"><path d="M436 140L456 218" stroke-width="27"/><path d="M482 208L488 236M508 214L510 242M532 226L531 250" stroke-width="27"/><path d="M448 262L418 236" stroke-width="25"/></g></g>
+<path d="M443 212L545 224Q550 280 526 304L540 360H458L456 304Q436 276 443 212Z" fill="#fff"/>
+<g stroke="#0b4f8a" stroke-width="3" fill="none"><path d="M494 330L456 218 436 140M494 330L483 212M494 330L509 218M494 330L532 230M494 330L448 262 418 236"/></g><g fill="#c1121f"><circle cx="494" cy="330" r="6"/><circle cx="456" cy="218" r="6"/><circle cx="446" cy="179" r="6"/><circle cx="483" cy="212" r="6"/><circle cx="509" cy="218" r="6"/><circle cx="532" cy="230" r="6"/><circle cx="448" cy="262" r="6"/><circle cx="418" cy="236" r="6"/></g><circle cx="433" cy="129" r="10" fill="#ff6b5e" stroke="#fff" stroke-width="4"/></svg></div>
+<div class="two"><div><h2>The idea</h2><p>A webcam already sees your hands, so it can become a way to control a computer without touching anything. AirDraw uses it for two things: to unlock the app and to draw.</p><h2>How it works</h2><ol><li><h3>Know the camera</h3><p>Photos of a chessboard are used to estimate the properties of the lens.</p></li><li><h3>Unlock it</h3><p>Show 3, 2, 1 and 5 fingers to the camera, and then a square.</p></li><li><h3>Follow the hand</h3><p>The program finds the hand by its skin colour and takes its highest point.</p></li><li><h3>Draw a smooth line</h3><p>A Kalman filter predicts the movement, so the line does not jump with every small error.</p></li></ol><h2>Worth knowing</h2><p>Finding the hand by colour is simple and fast, but it depends on the light and the background. A learned hand detector would be the next step.</p><figure><img src="../assets/airdraw.gif" alt="A real run: finger code, square and drawing" loading="lazy"><figcaption>A real run: finger code, square and drawing</figcaption></figure></div>
+<aside><h3>Built with</h3><p>Python, OpenCV, MediaPipe, NumPy</p><h3>Team</h3><p>A team of two</p><p>University project, Comillas ICAI</p><p><a class="b" href="https://github.com/claudiaperezz/airdraw">View on GitHub</a></p></aside></div>
+<p class="next">Next project: <a href="local-chatbot.html">A chatbot that runs locally</a></p>
+</article></main>
+<footer id="contact" class="band">
+<div class="wrap foot"><div><h2>Contact</h2><p>LinkedIn is the best way to reach me.</p></div>
+<ul><li><a href="https://www.linkedin.com/in/claudia-perez-cuadra-108835383">LinkedIn</a></li><li><a href="https://github.com/claudiaperezz">GitHub</a></li><li>Madrid, Spain</li></ul></div>
+</footer>
+</body>
+</html>
