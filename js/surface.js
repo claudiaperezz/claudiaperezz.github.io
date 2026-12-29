@@ -49,7 +49,7 @@ if(!gl)box.classList.add('nogl');else{
  let yaw=-.75,pitch=.62,view,W,Hh,dpr;
  const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],unit=a=>{const l=Math.hypot(...a);return a.map(v=>v/l)};
  function look(){const wide=W/Hh>1.15,side=wide&&innerWidth>1240,D=wide?3.45:3.5,T=.4,aim=[0,0,.42],cam=[aim[0]+D*Math.cos(pitch)*Math.cos(yaw),aim[1]+D*Math.cos(pitch)*Math.sin(yaw),aim[2]+D*Math.sin(pitch)];
-  const F=unit(aim.map((v,k)=>v-cam[k])),R=unit(cross(F,[0,0,1])),U=cross(R,F);view={cam,R,U,F,v:[wide?T*W/Hh:.46,wide?T:.46*Hh/W,side?.44:0,side?.03:0]}}
+  const F=unit(aim.map((v,k)=>v-cam[k])),R=unit(cross(F,[0,0,1])),U=cross(R,F);view={cam,R,U,F,v:[wide?T*W/Hh:.46,wide?T:.46*Hh/W,side?.5:0,side?.03:0]}}
  function clip(x,y,up=.014){const p=[x,y,Z(x,y)+up],{cam,R,U,F,v}=view,d=p.map((a,k)=>a-cam[k]),z=dot(d,F);return[dot(d,R)/v[0]+v[2]*z,dot(d,U)/v[1]+v[3]*z,((z-.1)/9.9*2-1)*z-.004*z,z]}
  function trail(){const o=[],put=(p,dx,dy,c,u,w)=>o.push(p[0]+dx/W*2*p[3],p[1]+dy/Hh*2*p[3],p[2],p[3],...c,u,w);
   for(const s of runs){const c=s.r.c,q=s.path.map(p=>clip(...p)),w=1.6*dpr;

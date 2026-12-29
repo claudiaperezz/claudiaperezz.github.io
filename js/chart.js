@@ -1,7 +1,7 @@
 /* Daily ADA price with the indicators of the gold table. */
-{
-const box=document.getElementById('chart'),cv=box.querySelector('canvas'),out=box.querySelector('output'),x=cv.getContext('2d');
-const rsi=box.dataset.rsi!==undefined,ink='#10131a',grey='#6a7280',blue='#1f3fe0',warm='#e2552f',line='#dfe3ea';
+for(const box of document.querySelectorAll('.chart')){
+const cv=box.querySelector('canvas'),out=box.querySelector('output'),x=cv.getContext('2d');
+const rsi=box.dataset.rsi!==undefined,dark=box.dataset.dark!==undefined,[ink,grey,blue,warm,line,area,raw]=dark?['#fff','#a5afc2','#7f95ff','#ff8a66','#2a3145','#1b2232','#76829a']:['#10131a','#6a7280','#1f3fe0','#e2552f','#dfe3ea','#eef1f6','#8e97a6'];
 let D,from=0,to=0,at=null;
 const day=i=>new Date(Date.UTC(2022,0,1+i)),f=(v,n=3)=>v==null?'n/a':v.toFixed(n);
 function say(i){const d=day(i).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
@@ -13,8 +13,8 @@ function draw(){if(!D)return;const r=Math.min(devicePixelRatio||1,2),W=cv.client
  const st=max-min>.6?.25:.1;for(let v=Math.ceil(min/st)*st;v<max;v+=st){x.strokeStyle=line;x.beginPath();x.moveTo(L,Y(v));x.lineTo(W-R,Y(v));x.stroke();x.fillText(v.toFixed(2),0,Y(v)+4)}
  x.textAlign='center';for(let i=from;i<to;i++){const d=day(i),m=d.getUTCMonth();if(d.getUTCDate()===1&&(n>500?m===0:m%3===0)){const s=n>500?String(d.getUTCFullYear()):d.toLocaleDateString('en-GB',{month:'short',timeZone:'UTC'});x.fillText(s,Math.max(X(i),L+14),H-6)}}x.textAlign='start';
  const curve=(a,c,w,Yy)=>{x.strokeStyle=c;x.lineWidth=w;x.lineJoin='round';x.beginPath();let on=false;for(let i=from;i<to;i++){if(a[i]==null)continue;on?x.lineTo(X(i),Yy(a[i])):x.moveTo(X(i),Yy(a[i]));on=true}x.stroke()};
- x.beginPath();x.moveTo(X(from),pb);for(let i=from;i<to;i++)x.lineTo(X(i),Y(D.close[i]));x.lineTo(X(to-1),pb);x.fillStyle='#eef1f6';x.fill();
- curve(D.close,'#8e97a6',1.1,Y);curve(D.sma,warm,2,Y);curve(D.ema,blue,2,Y);
+ x.beginPath();x.moveTo(X(from),pb);for(let i=from;i<to;i++)x.lineTo(X(i),Y(D.close[i]));x.lineTo(X(to-1),pb);x.fillStyle=area;x.fill();
+ curve(D.close,raw,1.1,Y);curve(D.sma,warm,2,Y);curve(D.ema,blue,2,Y);
  if(rsi){const q=v=>lo+(100-v)/100*(H-B-lo);x.strokeStyle=line;for(const v of[30,70]){x.lineWidth=1;x.beginPath();x.moveTo(L,q(v));x.lineTo(W-R,q(v));x.stroke();x.fillStyle=grey;x.fillText(v,8,q(v)+4)}curve(D.rsi,ink,1,q)}
  if(at!=null){x.strokeStyle=ink;x.lineWidth=1;x.beginPath();x.moveTo(X(at),6);x.lineTo(X(at),H-B);x.stroke();for(const[a,c]of[[D.sma,warm],[D.ema,blue],[D.close,ink]]){x.fillStyle=c;x.beginPath();x.arc(X(at),Y(a[at]),3.5,0,7);x.fill()}}
  say(at??to-1)}
