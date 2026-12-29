@@ -109,3 +109,4 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,t
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .sec .shot img,.sec .shot video{height:auto}
 @media(max-width:560px){#menu .in{column-gap:12px}}
+.path li{align-items:baseline}.path h3:last-child{margin:0}
