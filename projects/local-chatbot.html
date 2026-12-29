@@ -3,36 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A chatbot that runs locally</title>
+<title>Local LLM chatbot, Claudia Pérez Cuadra</title>
 <meta name="claude:search" content="A complete chat application whose language model runs on your own machine instead of in the cloud.">
 <meta name="description" content="A complete chat application whose language model runs on your own machine instead of in the cloud.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="A chatbot that runs locally">
+<meta property="og:title" content="Local LLM chatbot, Claudia Pérez Cuadra">
 <meta property="og:description" content="A complete chat application whose language model runs on your own machine instead of in the cloud.">
 <meta property="og:image" content="https://claudiaperezz.github.io/assets/social.png">
 <meta property="og:url" content="https://claudiaperezz.github.io/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d13">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../css/style.css">
+<script defer src="../js/video.js"></script>
 </head>
 <body>
-<header class="top band"><nav class="wrap" aria-label="Main"><a class="me" href="../index.html">Claudia Pérez Cuadra</a><span><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></span></nav></header>
-<main class="band"><article class="wrap">
-<p class="kind">Generative AI · Team project</p><h1>A chatbot that runs locally</h1><p class="intro">A complete chat application whose language model runs on your own machine instead of in the cloud.</p>
-<div class="fig"><svg viewBox="0 0 640 360" role="img" aria-label="A chat window running on a laptop"><rect width="640" height="360" fill="#0b4f8a"/><path d="M0 296H640V360H0Z" fill="#083c69"/>
-<rect x="122" y="40" width="396" height="258" rx="14" fill="#10131a"/><rect x="134" y="52" width="372" height="234" rx="6" fill="#fff"/><path d="M84 298H556L578 318a6 6 0 0 1-4 10H66a6 6 0 0 1-4-10Z" fill="#d5dde6"/><path d="M270 298h100l-8 9h-84z" fill="#a9b8c8"/>
-<rect x="134" y="52" width="92" height="234" rx="6" fill="#e6f0f9"/><rect x="146" y="70" width="68" height="20" rx="5" fill="#0b4f8a"/><g fill="#a9c4dc"><rect x="146" y="104" width="62" height="7" rx="3"/><rect x="146" y="122" width="48" height="7" rx="3"/><rect x="146" y="140" width="66" height="7" rx="3"/></g>
-<rect x="322" y="74" width="166" height="38" rx="14" fill="#c1121f"/><text x="405" y="98" font-size="13" text-anchor="middle" fill="#fff">Where do you run?</text>
-<rect x="244" y="126" width="206" height="62" rx="14" fill="#e6f0f9"/><text x="260" y="151" font-size="13" fill="#10131a">On this computer. Nothing</text><text x="260" y="171" font-size="13" fill="#10131a">you write leaves it.</text>
-<rect x="244" y="244" width="244" height="28" rx="14" fill="#fff" stroke="#a9b8c8" stroke-width="1.5"/><circle cx="474" cy="258" r="9" fill="#0b4f8a"/></svg></div>
-<div class="two"><div><h2>The idea</h2><p>Most chat assistants send every message to an outside service. Here the model runs next to the application, so conversations stay on the machine that hosts it.</p><h2>How it works</h2><ol><li><h3>Sign in</h3><p>Each person has an account, a profile and their own conversation history.</p></li><li><h3>Write a message</h3><p>The web interface, built with Next.js and React, sends it to a Django API.</p></li><li><h3>Get an answer</h3><p>The API passes the conversation to a Llama 3.2 model served by Ollama and saves the reply.</p></li><li><h3>Keep it under control</h3><p>Message limits and an admin panel help manage how the service is used.</p></li></ol><h2>Worth knowing</h2><p>Interface, API, database and model each run as a separate service, and Docker Compose starts them together.</p><figure><img src="../assets/chatbot-conversation.png" alt="A question and its answer in the chat" loading="lazy"><figcaption>A question and its answer in the chat</figcaption></figure><figure><img src="../assets/chatbot-chats.png" alt="The list of saved chats" loading="lazy"><figcaption>The list of saved chats</figcaption></figure></div>
-<aside><h3>Built with</h3><p>Next.js, React, Django REST Framework, PostgreSQL, Ollama, Docker</p><h3>Team</h3><p>University team project</p><p>University project, Comillas ICAI</p><p><a class="b" href="https://github.com/claudiaperezz/local-llm-chatbot">View on GitHub</a></p></aside></div>
-<p class="next">Next project: <a href="space-joyride.html">Space Joyride</a></p>
-</article></main>
-<footer id="contact" class="band">
-<div class="wrap foot"><div><h2>Contact</h2><p>LinkedIn is the best way to reach me.</p></div>
-<ul><li><a href="https://www.linkedin.com/in/claudia-perez-cuadra-108835383">LinkedIn</a></li><li><a href="https://github.com/claudiaperezz">GitHub</a></li><li>Madrid, Spain</li></ul></div>
-</footer>
+<header class="top dark"><nav class="in" aria-label="Main"><a href="../index.html"><b>Claudia Pérez Cuadra</b></a>
+<ul><li><a href="../index.html#projects">Projects</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#experience">Experience</a></li></ul></nav><div class="in"><h1>Local LLM chatbot</h1><p class="lede">A complete chat application whose language model runs on your own machine instead of in the cloud.</p>
+<dl class="facts"><div><dt>Area</dt><dd>Generative AI</dd></div><div><dt>Team</dt><dd>Team project, Comillas ICAI</dd></div><div><dt>Built with</dt><dd>Ollama, Llama 3.2, Next.js, React, Django REST Framework, PostgreSQL, Docker</dd></div><div class="go"><a href="https://github.com/claudiaperezz/local-llm-chatbot">View the code</a></div></dl></div></header>
+<main><div class="lead"><div class="in"><figure><div class="shot"><img src="../assets/chatbot-conversation.webp" alt="A question about gradient descent and its answer in the chat" width="1600" height="1000" loading="lazy"></div><figcaption>A sample conversation. The interface is in Spanish.</figcaption></figure></div></div>
+<div class="in"><section class="sec"><h2>The problem</h2><div><p>Most chat assistants send every message to an outside service. Here the model runs next to the application, so conversations stay on the machine that hosts it. The project covers everything around the model that turns it into a usable product.</p></div></section>
+<section class="sec"><h2>Architecture</h2><div><div class="flow"><div><p>Each message</p><div class="lane"><span>Next.js interface<small>Browser</small></span><span>Django REST API<small>JWT and message limit</small></span><span class=key>Ollama<small>Llama 3.2 3B</small></span></div></div><div><p>Accounts and history</p><div class="lane"><span>Next.js interface<small>Browser</small></span><span>Django REST API<small>Users and chats</small></span><span>PostgreSQL<small>Stored conversations</small></span></div></div></div><ol class="steps"><li><h3>Context</h3><p>The API loads the whole conversation and sends it to the model, so follow-up questions work.</p></li><li><h3>Limits</h3><p>Each user has a message limit, checked before the model is called. Administrators can manage users and reset their limits.</p></li><li><h3>Failure</h3><p>If the model is not available, the question is discarded and the user sees a clear error, so the history never keeps a question without an answer.</p></li><li><h3>Deployment</h3><p>Interface, API, database and model are separate services, started together with Docker Compose.</p></li></ol></div></section>
+<section class="sec"><h2>Screens</h2><div><figure><div class=shot><img src="../assets/chatbot-chats.webp" alt="List of saved chats" width="1600" height="1000" loading="lazy"></div><figcaption>Saved chats, with search and the message count</figcaption></figure></div></section>
+<section class="sec"><h2>Limits</h2><div><p>It is meant to run on a local machine. It uses the development server of Django and has very few automated tests, so it would need more work before production.</p></div></section>
+</div>
+<div class="next"><div class="in"><a href="space-joyride.html"><span>Next project</span>Space Joyride</a></div></div></main>
+<footer id="contact" class="dark"><div class="in"><div><h2>Contact</h2><p>LinkedIn is the best way to reach me. I am based in Madrid.</p></div>
+<ul><li><a href="https://www.linkedin.com/in/claudia-perez-cuadra-108835383">LinkedIn</a></li><li><a href="https://github.com/claudiaperezz">GitHub</a></li></ul></div></footer>
 </body>
 </html>
